@@ -102,4 +102,4 @@ MIT
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=24kchengYe.easy-cc)
 
-[![Star History Chart](https://api.star-history.com/svg?repos=24kchengYe/easy-cc&type=Date)](https://star-history.com/#24kchengYe/easy-cc&Date)
+[![Star History](https://starchart.cc/24kchengYe/easy-cc.svg)](https://starchart.cc/24kchengYe/easy-cc)
